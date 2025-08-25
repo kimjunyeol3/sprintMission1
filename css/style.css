@@ -2,7 +2,11 @@
     font-family: 'ROKAF Sans';
     src: url('../font/ROKAFSans.otf') format('opentype');
 }
-/* 로고 폰트 적용이 안됨;; */
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Thin.woff') format('woff');
+}
 
 body {
     background-color: #CFE5FF;
@@ -46,7 +50,7 @@ header {
     justify-content: center;
     align-items: center;
     text-decoration: none;
-    gap: 18px;
+    gap: 10px;
 }
 
 .nav-left img {
@@ -59,6 +63,7 @@ header {
     font-size: 25.63px;
     font-weight: 700;
     color: #3692FF;
+    margin-top: 8px;
 }
 
 .nav-right .login-button {
